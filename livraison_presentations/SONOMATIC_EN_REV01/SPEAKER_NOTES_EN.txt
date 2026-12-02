@@ -1,0 +1,99 @@
+SLIDE 01 — The Digital Twin — Living Engineering
+Thank you for the opportunity to discuss BYTE NDT. I would like to focus on the examination twin: how we connect the object, the physical action and the response before committing to a particular inspection arrangement. The blade-root cases provide a worked example. I will then ask which oil and gas or subsea examination would make a useful pilot with Sonomatic. The aim is to connect preparation to a subsequent physical trial, not to claim that numerical preparation replaces that trial.
+Target: 40 seconds
+
+SLIDE 02 — Start with the examination problem
+The practical trigger is an examination question: a critical region, a difficult access and an instrument or scanner arrangement that has not yet been fixed. Trial pieces and equipment may be limited. We need to investigate the geometry, the likely wave paths, the settings and the evidence required for a useful decision. The twin connects these activities so that assumptions and versions do not disappear between CAD, software, hardware and the final report. This is the opportunity I would like to discuss, rather than a claim about a particular Sonomatic deployment.
+Target: 50 seconds
+
+SLIDE 03 — Three connected building blocks
+These are the three building blocks used in the original film: Object, Field and Response. More generally, we can call them the object and environment, the physical action, and the results of that action. The twin is the connected examination context spanning all three. Geometry, indication definitions, probe settings, results and reports must share reference frames, identifiers and versions. Changing an indication or a condition is a change to the case, not simply moving a marker in a picture. The Living Engineering loop comes from retaining and comparing successive states with their conditions.
+Target: 60 seconds
+
+SLIDE 04 — The object–field–response relation
+This is the compact relation presented in the first video. T describes the object; G describes the field or effective propagation kernel; R is the resulting response. It is an organising formulation, not a universal proof of an elastic solver. For pulse-echo channels, the response model must include both transmission and reception. Depending on the formulation, the effective kernel therefore contains outgoing and return propagation, scattering assumptions and the selected wave modes. The appendix makes that channel-level interpretation explicit. Each application needs its own declared assumptions and checks; a visually convincing result is not sufficient to establish physical accuracy.
+Target: 65 seconds
+
+SLIDE 05 — The three blocks in the original introduction
+Play the embedded 42-second extract. It comes from 00:29–01:11 of the English introductory film and shows the physical testing principle, the three blocks and the object description. We do not play the full six-minute film during the main talk. Pause if needed to relate the diagram back to the examination question. The complete introduction is available through the web button and in the offline video folder.
+Target: 47 seconds
+
+SLIDE 06 — Construct the Twin progressively
+The twin is built progressively. First define the case and the inspection objective. Then prepare the examination: accessible surfaces, positions, orientations, probe and wedge and the selected focal laws. Response data can come from an appropriate calculation or an existing acquisition, but these origins must remain identifiable. Interpretation and the report use the same case context. Finally, retain the changes and feedback as a new state. This is why the report is part of the examination workflow rather than a disconnected document written at the end.
+Target: 50 seconds
+
+SLIDE 07 — Phased arrays: use 1D and 2D deliberately
+A one-dimensional array primarily steers and focuses in one plane; mechanical position and probe orientation remain important for access and coverage. A two-dimensional matrix provides an additional electronic steering direction. In the blade-root reference cases, the matrix has eight by eight elements. This does not mean that every direction or every focal law can automatically be used by any instrument. Aperture, pitch, frequency, wedge geometry, mode selection and instrument capabilities constrain the useful laws. The design question is which combination of mechanical motion and electronic steering addresses the region of interest.
+Target: 60 seconds
+
+SLIDE 08 — Worked example: the first root groove of L0 blades
+The blade root is the worked example supporting the method. The geometry illustration is retained from the source presentation; the current film datasets are identified separately as C1 and C2. C1 uses intrados support to examine the first extrados groove and contains 41 source positions and five EDM reference indications. C2 uses extrados support towards the first intrados groove G1, with 199 source positions and six EDM references. They are complementary configurations, not the same scan with a different label. The source presentation included historical B001 and B006 layers; their old performance figures must not be mixed with these current cases.
+Target: 60 seconds
+
+SLIDE 09 — Design the mechanical path and the focal laws together
+The path and focal laws must be designed together. The guide concept addresses the limited gap between neighbouring blades; the contact geometry determines the local pose. Electronic sector and skew exploration are then associated with that pose. Both source cases contain 85 laws per position. One mechanical pass means one trajectory for that configuration, not one firing and not a pass that replaces both C1 and C2. The nominal wedge setting, a direction measured relative to a horizontal plane and the local incidence relative to a curved surface are different quantities. We keep those reference frames explicit.
+Target: 60 seconds
+
+SLIDE 10 — C1 — continuous probe motion and scan construction
+Click the embedded video. This 1 minute 42 second extract preserves the complete continuous scan segment and completed map from the C1 English film. Observe the probe moving while the map, encoded trace and UT cloud grow. The encoder and speed are simulated; the recorded source data are being replayed, not newly acquired from connected UT equipment. Playback acceleration is labelled within the source film. Do not speak over every plot update: point out the shared position context, then let the motion demonstrate the sequence.
+Target: 107 seconds
+
+SLIDE 11 — TFM: focus the response at every image point
+TFM means Total Focusing Method. For each point P in the region of interest, we sample and coherently sum the signals for transmitter–receiver pairs at the relevant travel times. Repeat the operation at every image point. We do not simply add positive magnitudes without time alignment. The selected path family may be direct or may include reflections or mode conversions if that reconstruction model supports them. Additional families can provide complementary information when the geometry and propagation model are appropriate; more paths do not automatically improve an image. Colours and contours describe the reconstructed response. They are not automatically the physical boundary or exact size of a crack. The displayed example is a source-case reconstruction, not new physical FMC acquisition.
+Target: 65 seconds
+
+SLIDE 12 — Voxels: read a response volume, not a cloud of defects
+A pixel is a two-dimensional grid cell; a voxel is a three-dimensional grid cell carrying a reconstructed response value. Dots in the volume view mark the centres of cells retained at the displayed threshold, not separate defects. U–V, U–W and V–W show maximum projections of the same volume along the omitted direction. A finer grid is not automatically better physical resolution. To compare states, preserve the coordinate frames, reconstruction settings and thresholds. In a volumetric TFM formulation the focusing calculation is evaluated on three-dimensional grid points; other processing methods can also populate voxels. The displayed volume extent is not automatically crack height or physical flaw volume.
+Target: 60 seconds
+
+SLIDE 13 — C2 — the complementary access configuration
+Play the C2 extract. This is the complementary configuration, with extrados support towards the first intrados groove. All 199 source rows are present at completion. The full English film then shows the six reference indications, their six TFM images, six voxel views and report. The encoded-trace layer and the frozen reference-table layer are distinct and must not be treated as identical peak values. This clip is still digital replay, with simulated position counting. The next physical trial must establish real motion, encoder registration, coupling and UT data synchronization.
+Target: 107 seconds
+
+SLIDE 14 — What the examination Twin produces
+The practical output is an engineering package: positions and orientations, selected law parameters and delay data, response records, criteria and report, and scanner geometry for a physical trial. Data export is a preparation for transfer, not proof that any arbitrary instrument can import the files directly. The selected instrument defines channel mapping, formats, voltage and timing settings, wedge delays, encoder/trigger interfaces and acquisition constraints. These must be adapted and checked. That boundary is important: the value is preparing the examination before hardware mobilisation and making subsequent verification explicit.
+Target: 55 seconds
+
+SLIDE 15 — From the digital study to a physical demonstrator
+The physical roadmap is staged. Concept STL files and numerical contact paths are available, and a full-scale root mock-up exists. The STL geometry is a study model, not an approved functional manufacturing release: fits, guide clearance and mechanical details still require verification. A printed PA dummy can support an initial motorised dry demonstrator with actual encoder feedback; motor command pulses alone are not position measurement. The real probe and wedge then require their physical geometry and acoustic reference data. Only after contact, coupling, timing and position registration are checked can the physical UT acquisition be compared to the digital preparation.
+Target: 55 seconds
+
+SLIDE 16 — Living Engineering: retain, compare and improve
+Living Engineering is the continuity between examination states. Retain the case, its settings and conditions, compare a subsequent observation and investigate why it differs, then update the examination strategy without losing the previous state. A change in the image may come from positioning, coupling, gain, reconstruction or an actual indication change. It must not be labelled crack growth automatically. Controlled scenarios can support documented learning datasets. Predictive learning and fracture or service-life assessment require their own models, material/loading data and validation; those are development directions, not established outputs of the present replay.
+Target: 60 seconds
+
+SLIDE 17 — Candidate pilot contexts for discussion with Sonomatic
+I suggest discussing three kinds of problems relevant to the areas you described: nozzle or branch-weld examinations, corrosion mapping and subsea access. These are candidate pilot contexts, not claims that the blade-root demonstrator has already solved an offshore examination. Each needs its own geometry, operating conditions, probe and data. For subsea work, handling, water path and coupling can be central to the examination definition. A first pilot should start with one concrete question and an available reference or dataset, rather than promising every technique and environment at once.
+Target: 50 seconds
+
+SLIDE 18 — Propose one jointly defined examination pilot
+The proposal is a jointly scoped pilot, not a preselected instrument purchase or a promise of qualification. We would agree a component, an access or coverage question, the available geometry and inspection data, the candidate probe/wedge and an observable reference. The output would be a connected case, a path and law-preparation study, a traceable interpretation and a physical verification plan. We would then review what the study actually establishes, the remaining uncertainties and whether a further trial is justified. This creates a concrete basis for cooperation and for deciding where BYTE NDT can be useful to Sonomatic.
+Target: 55 seconds
+
+SLIDE 19 — One examination context — from design to feedback
+The central message is the connection: object, physical action and response remain part of the same versioned examination context. The digital study prepares an examination; the physical work confronts it with measured evidence; feedback prepares the next examination. I would now like to hear which forthcoming problem would be a useful first case to scope together.
+Target: 35 seconds
+
+SLIDE 20 — Video library and discussion controls
+This is the resource page, normally used after the main presentation. The three short extracts are embedded in their slides. The full films and the existing chapter players are in the offline package. Extract the entire folder and keep the PowerPoint beside the videos folder. The web buttons provide a fallback. The PDF contains posters and links rather than playable embedded clips. Test video playback and audio in the target desktop PowerPoint before the call; playback behaviour in browser PowerPoint and other viewers may differ.
+Target: 20 seconds
+
+SLIDE 21 — Model scope: state what each result represents
+Use this appendix if model fidelity is discussed. The source films replay digital case data. A display of a geometry, a ray or a coloured field is not sufficient evidence for a full elastic wave model. Green, Born, Kirchhoff and GTD formulations have different roles and validity domains and must not be named as interchangeable implemented capabilities. Identify which model produced each result and distinguish numerical or geometry checks from experimental comparison and industrial qualification. In particular, do not infer a trained predictive model or a service-life result from the present images.
+Target: 0 seconds
+
+SLIDE 22 — Angle references on a curved surface
+The 45-degree global direction described by the author is relative to the horizontal reference plane. At a curved contact surface, the local tangent and normal change, so the local angle need not equal that global direction. The nominal 55-degree shear-wave wedge setting refers to specified steel and propagation conditions; it is not automatically the geometric wedge slope. A real design needs the probe element coordinates, wedge geometry and acoustic velocity, contact geometry and tool offsets. These quantities must not be silently substituted for one another. The diagram is illustrative, not a reconstruction of a specific ray.
+Target: 0 seconds
+
+SLIDE 23 — Channel response and TFM: define the selected kernel
+This appendix expands the shorthand used in the introduction. For a scalar single-scattering description, a transmitter–receiver channel contains the outgoing propagator, the local interaction term and return propagation, with factors and weights depending on convention. In a full elastic treatment these are not generally simple scalar products. TFM then samples the measured or simulated channels at the travel times for each image point and sums coherently over the selected pairs. Each selected mode/path family needs a defined kernel; different path families may yield separate images or be compounded according to the method. This slide explains the principle and is not a claim that every term or mode is calculated by the supplied demonstrators.
+Target: 0 seconds
+
+SLIDE 24 — Keep current cases and historical evidence separate
+The current case counts are taken from the supplied source records: C1 has 41 positions and five EDM references; C2 has 199 positions and six EDM references; both use 85 laws per source position. The older presentation contains B001/B006 numbers, including a strict localisation example. Those historical values were not imported as current-case statistics. The C2 encoded response display and frozen reference report also have separate provenance. A source comparison must identify dataset, frame, threshold and criterion before claiming a pass rate or physical accuracy.
+Target: 0 seconds
+
+SLIDE 25 — Related demonstrators: nozzle studies and training
+These related applications demonstrate how the examination-twin approach can support other geometry and learning contexts. They are not all at the same development stage. The nozzle project includes geometry and reduced scalar/educational models with explicit limits; the blade-root C1/C2 engines are not automatically the same nozzle solver. P03 is an existing longitudinal-weld handling and interpretation demonstrator. The full V1/SDH calibration, DAC, cascade and two-report workflow is a proposed pilot extension, and the T-joint case remains a separate development. Public application links are supplied as reference links; live availability and the selected language must be checked before using them during the call.
+Target: 0 seconds

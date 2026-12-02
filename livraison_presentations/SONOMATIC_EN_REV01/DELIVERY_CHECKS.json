@@ -1,0 +1,23 @@
+{
+  "slides": 25,
+  "main_slides": 20,
+  "appendices": 5,
+  "embedded_movies": 3,
+  "speaker_notes_slides": 25,
+  "pdf_pages": 25,
+  "pack_bytes": 85820943,
+  "files": {
+    "BYTE_NDT_Sonomatic_Twin_Engineering_EN_REV01.pptx": {
+      "bytes": 14011506,
+      "sha256": "844b63a7ee85cdc628f00209c0ffb766cda47511b8e5c69dd0c4b8bc15676bce"
+    },
+    "BYTE_NDT_Sonomatic_Twin_Engineering_EN_REV01.pdf": {
+      "bytes": 1529828,
+      "sha256": "466470a73762aadec1871291eb98d0267944c0c72b10e4e729e39679e365108f"
+    },
+    "PACK_SONOMATIC_EN_REV01.zip": {
+      "bytes": 85820943,
+      "sha256": "21724bc9d772492d4bd5f111747c12e7a1f2ff821f1f8dfffe6743511137b439"
+    }
+  }
+}
