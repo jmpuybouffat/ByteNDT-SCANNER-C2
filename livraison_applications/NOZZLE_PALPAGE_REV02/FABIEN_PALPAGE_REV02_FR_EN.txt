@@ -1,0 +1,24 @@
+BYTE NDT — NOZZLE — PALPAGE REV02 — 6 décembre 2026
+
+FR — DEMARRAGE ET ESSAI
+Exporter les données de l'ancienne session avant de la fermer. Arrêter son lanceur avec Ctrl+C dans sa fenêtre de commandes. Extraire cette archive dans un nouveau dossier, puis lancer OUVRIR_NOZZLE_WINDOWS.bat. Une installation de dépendances peut avoir lieu au premier lancement. L'onglet doit indiquer NOZZLE PALPAGE REV02. Les contrôles nouveaux sont dans 3 · Scan manuel.
+
+1. Charger le témoin MWB 45° / 4 MHz. Garder la porte à 0–20 µs et le gain fixe pour les comparaisons.
+2. Cliquer Centrer sur la sonde pour agrandir la zone de travail. Cette action change seulement la caméra.
+3. Saisir près de la sonde et glisser avec Sensibilité souris = Fine ×0,25. Maj diminue encore la sensibilité par quatre. La cible de saisie mesure 40 pixels CSS de rayon ; ce n'est pas le volume réel du sabot.
+4. Les boutons Arc −/+ et Z −/+ déplacent par pas, 0,5 mm par défaut. Le pas est réglable de 0,1 à 10 mm. Après clic dans la vue, les flèches font les mêmes déplacements ; Q/E orientent de −/+1°.
+5. En mode Geste = Tourner pièce, le glissement agit uniquement sur la caméra. Le geste de palpage utilise la tangente locale ; il ne dépend plus d'une intersection souris/cylindre pouvant devenir instable en bord de silhouette.
+6. Les butées de scan et d'encombrement restent actives. STOP, Espace et Echap arrêtent le mouvement.
+7. L'A-scan scalaire affiche le pic courant dans la porte et le maximum historique séparément. Les données périmées ne sont pas conservées comme réponse courante pendant un calcul.
+
+POUR FABIEN
+Le client RV reste à intégrer. Ce lot améliore le geste souris ; il ne prétend pas ajouter une immersion ou un suivi matériel. Exporter scène RV produit NOZZLE_VR_SCENE_V1.json. Consulter VR_SCENE_SCHEMA.md et l'interface window.BYTE_NDT. Ne pas modifier le repère ni déduire une pose de la caméra. Les vérifications d'accès sont encore fondées sur une empreinte de sabot approchée. Les critères pédagogiques et de fluidité doivent être évalués sur le poste cible.
+
+VERIFICATIONS EXECUTEES
+Saisie décentrée sans saut, déplacement fin ×0,25 et Maj ×0,25, pas physiques de 0,5 mm en Z/arc, indépendance de la caméra et du palpeur, arrêts géométriques, relâchement hors canevas, séquences raster, libellés EN, calcul scalaire et exécution en iframe de type Streamlit. Ces tests sont logiciels, pas une validation physique d'examen.
+
+EN — START AND TEST
+Export old session data first. Stop the old launcher using Ctrl+C in its command window. Extract into a new folder and run OUVRIR_NOZZLE_WINDOWS.bat. Python and initial dependency installation are required. The browser tab should say NOZZLE PALPAGE REV02.
+Load the MWB 45° / 4 MHz witness. Keep gain fixed and set the A-scan gate to 0–20 microseconds. Focus on probe enlarges the working area without changing the probe pose. Grab near the probe and drag; Fine ×0.25 is default and Shift adds a further factor of 0.25. Arc/Z buttons and arrow keys use a 0.5 mm step, adjustable from 0.1 to 10 mm. Q/E rotate −/+1 degree after focusing the view. Camera rotation remains independent. Stops remain active.
+The scalar A-scan distinguishes current gated peak from historical maximum. This increment improves mouse manipulation; actual immersive tracking remains Fabien's integration task. VR scene export and window.BYTE_NDT retain their existing conventions. Check VR_SCENE_SCHEMA.md. No camera-to-probe pose inference. Evaluate smoothness and teaching usability on the target computer.
+Software checks: off-centre no-jump grab, sensitivity scaling and Shift, physical 0.5 mm increments, camera isolation, geometric stops, out-of-canvas release, raster sequences, English labels, scalar calculation and Streamlit-style iframe. Not physical examination validation.
