@@ -1,0 +1,10 @@
+BYTE NDT — REV20 — V1 puis CAD / TCG et transfert
+
+1. Extraire tout le ZIP dans un nouveau dossier. Conserver REV19 et ses exports JSON.
+2. Ouvrir OUVRIR_V1_FR.html dans Chrome ou Edge (EN pour anglais). Cette page contient toute l’application.
+3. Ouvrir MANUEL_V1_REV20_FR_EN.html dans une seconde fenêtre.
+4. Effectuer les trois relevés V1 : R100, SDH 1,5 mm, angle sur interface PMMA. Régler distance / retard après les deux premiers relevés, puis calculer et reporter les vérifications.
+5. Reprendre les captures SDH JSON existantes, tracer la CAD / TCG, vérifier son rattachement V1, renseigner le transfert signé, puis appliquer au palpage nozzle.
+
+Exercice numérique scalaire : index 8 mm et retard 2 µs sont des paramètres déclarés de formation, pas des données constructeur. Voir les limites dans le manuel. Les parcours réfléchis du nozzle restent à compléter.
+Les exports JSON conservent les relevés et leur historique. Une importation de captures ne restaure pas automatiquement tout un examen.
